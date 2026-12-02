@@ -16,43 +16,107 @@
 <meta property="og:image:height" content="628">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jucalast.github.io/linkb2b-landing.png">
-<style>
-  :root { --bg:#0b0b10; --fg:#e8e8f0; --muted:#a3a3b5; --accent:#8b7bff; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.6; }
-  main { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; }
-  .lead { color: var(--muted); font-size: 18px; margin: 0 0 28px; }
-  img.hero { width: 100%; height: auto; border-radius: 14px; border: 1px solid #23232f; display: block; margin: 0 0 28px; }
-  ul { padding-left: 20px; margin: 0 0 28px; }
-  li { margin: 0 0 8px; }
-  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
-  a.btn { display: inline-block; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid var(--accent); color: var(--fg); }
-  a.btn.solid { background: var(--accent); color: #0b0b10; }
-  .fine { margin-top: 36px; color: var(--muted); font-size: 14px; }
-  a { color: var(--accent); }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@600;700&display=swap">
+<link rel="stylesheet" href="base.css">
 </head>
 <body>
+<header class="top">
+  <a class="logo" href="index.html">JLFM</a>
+  <nav>
+    <a class="opt" href="#recursos">O que faz</a>
+    <a class="opt" href="#stack">Tecnologia</a>
+    <a href="index.html">← Portfólio</a>
+  </nav>
+</header>
+
 <main>
-  <h1>LinkB2B — CRM com IA para vendas B2B</h1>
-  <p class="lead">Preenche o CRM, mapeia quem decide dentro da empresa e sugere os follow-ups. Produto próprio, disponível para empresas.</p>
+  <section class="hero on-black">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Produto próprio · disponível para empresas</p>
+      <h1>Seu CRM <em>no automático.</em></h1>
+      <p class="lede">O LinkB2B preenche o CRM, mapeia quem decide dentro da empresa e sugere os follow-ups. O vendedor pede em português e o sistema executa.</p>
+      <div class="cta-row">
+        <a class="pill solid" href="mailto:joaoluccas637@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20do%20LinkB2B">Pedir demonstração</a>
+        <a class="pill" href="https://linkb2b-app.duckdns.org/landing" target="_blank" rel="noopener">Ver a landing page ↗</a>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span><i>·</i> Pipedrive <i>·</i> E-mail <i>·</i> WhatsApp <i>·</i> Mapeador de decisores <i>·</i> Copiloto de IA <i>·</i> App mobile <i>·</i> MCP</span>
+        <span><i>·</i> Pipedrive <i>·</i> E-mail <i>·</i> WhatsApp <i>·</i> Mapeador de decisores <i>·</i> Copiloto de IA <i>·</i> App mobile <i>·</i> MCP</span>
+      </div>
+    </div>
+  </section>
 
-  <img class="hero" src="linkb2b-landing.png" alt="Tela do LinkB2B: painel do CRM e app mobile, com dados fictícios" width="1200" height="628">
+  <section class="on-cream" id="visual">
+    <div class="wrap">
+      <div class="figure reveal">
+        <div class="block"></div>
+        <img src="linkb2b-landing.png" alt="Tela do LinkB2B: painel do CRM e app mobile, com dados fictícios" width="1200" height="628">
+      </div>
+      <p class="reveal" style="margin-top:34px;font-family:var(--font-mono);font-size:.74rem;color:var(--ink-soft)">As telas usam dados fictícios.</p>
+    </div>
+  </section>
 
-  <ul>
-    <li>Integra <strong>Pipedrive</strong>, e-mail e WhatsApp ao histórico de cada negócio.</li>
-    <li><strong>Mapeador de decisores:</strong> descobre quem participa da compra, não só a recepção.</li>
-    <li><strong>Copiloto em português:</strong> o vendedor pede e o sistema executa no CRM.</li>
-    <li>Servidor <strong>MCP</strong> para assistentes de IA, painel web e app mobile.</li>
-  </ul>
+  <section class="on-black" id="recursos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">O que faz</p>
+        <h2>Menos digitação, <em>mais venda.</em></h2>
+      </div>
+      <div class="reveal" style="--line:rgba(245,243,236,.16)">
+        <style>
+          #recursos .row{border-top-color:rgba(245,243,236,.16);}
+          #recursos .row:last-of-type{border-bottom-color:rgba(245,243,236,.16);}
+          #recursos .row .idx{color:var(--gold);}
+          #recursos .row p{color:var(--white-soft);}
+        </style>
+        <div class="row" style="grid-template-columns:5rem 1fr 1.2fr">
+          <span class="idx">01</span><h3>Integra seu histórico</h3>
+          <p>Pipedrive, e-mail e WhatsApp ligados ao histórico de cada negócio, num lugar só.</p>
+        </div>
+        <div class="row" style="grid-template-columns:5rem 1fr 1.2fr">
+          <span class="idx">02</span><h3>Mapeador de decisores</h3>
+          <p>Descobre quem participa da compra, não só a recepção.</p>
+        </div>
+        <div class="row" style="grid-template-columns:5rem 1fr 1.2fr">
+          <span class="idx">03</span><h3>Copiloto em português</h3>
+          <p>O vendedor pede e o sistema executa no CRM.</p>
+        </div>
+        <div class="row" style="grid-template-columns:5rem 1fr 1.2fr">
+          <span class="idx">04</span><h3>Web, mobile e MCP</h3>
+          <p>Painel web, app mobile e servidor MCP para assistentes de IA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="cta">
-    <a class="btn solid" href="mailto:joaoluccas637@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20do%20LinkB2B">Pedir demonstração</a>
-    <a class="btn" href="https://linkb2b-app.duckdns.org/landing" target="_blank" rel="noopener">Ver a landing page</a>
-  </div>
-
-  <p class="fine">Por <a href="https://jucalast.github.io/">João Luccas</a>, desenvolvedor full-stack. As telas usam dados fictícios.</p>
+  <section class="on-gold" id="stack">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Tecnologia</p>
+        <h2>Feito do zero, <em>de ponta a ponta.</em></h2>
+      </div>
+      <p class="reveal" style="max-width:60ch;font-size:1.1rem">Backend em Python/FastAPI com fila assíncrona (Redis), painel em Next.js, app em React Native e login com Google e Microsoft. Criado e mantido por mim, com deploy automatizado em servidor próprio.</p>
+    </div>
+  </section>
 </main>
+
+<footer class="close on-black" id="contato">
+  <div class="wrap">
+    <p class="eyebrow">Demonstração</p>
+    <h2>Quer ver <em>funcionando?</em></h2>
+    <div class="cta-row">
+      <a class="pill solid" href="mailto:joaoluccas637@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20do%20LinkB2B">Pedir demonstração</a>
+      <a class="pill" href="https://wa.me/5511949822203?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Quero%20ver%20o%20LinkB2B." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="pill" href="https://linkb2b-app.duckdns.org/landing" target="_blank" rel="noopener">Landing page ↗</a>
+    </div>
+    <div class="fine">
+      <span>Por <a href="index.html" style="color:var(--gold)">João Luccas</a>, desenvolvedor full-stack</span>
+      <span>Indaiatuba, SP</span>
+    </div>
+  </div>
+</footer>
+<script src="reveal.js"></script>
 </body>
 </html>
